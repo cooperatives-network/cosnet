@@ -1,0 +1,21 @@
+# 规范：
+# 1. 尽可能避免作为前缀或后缀的/符号。
+# 2. 按技术栈分类，杂项写最前面，每类前注释后空行。
+# 3. 类别注释尽可能采用单行简短名称注释，以&连接，首字母大写，尾随句点。
+
+Desktop.ini
+.DS_Store
+.fleet
+.idea
+*.iml
+*.ipr
+*.iws
+
+# Node & Next.
+node_modules
+.vercel
+.next
+build
+out
+next-env.d.ts
+tsconfig.tsbuildinfo
