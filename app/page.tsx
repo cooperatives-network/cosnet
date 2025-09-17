@@ -1,3 +1,5 @@
+import utils from "@components/utils.module.scss"
+
 export default function () {
-  return <div>占位符</div>
+  return <div className={utils.placeholder}>占位符</div>
 }

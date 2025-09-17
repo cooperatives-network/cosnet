@@ -17,6 +17,9 @@
     "readme.md": "license, license-*"
   },
 
+  // 使用工作区版本tsc以支持css-module的代码提示。
+  "typescript.tsdk": "node_modules/typescript/lib",
+
   // 代码拼写检查器(需要安装推荐的扩展)。
   "cSpell.ignorePaths": ["node_modules", "pnpm-lock.yaml", "LICENSE-*"],
   "cSpell.words": ["cosnet", "esbenp", "oxlint", "turbopack", "vercel"]
