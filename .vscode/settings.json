@@ -19,5 +19,5 @@
 
   // 代码拼写检查器(需要安装推荐的扩展)。
   "cSpell.ignorePaths": ["node_modules", "pnpm-lock.yaml", "LICENSE-*"],
-  "cSpell.words": ["cosnet", "esbenp", "oxlint"]
+  "cSpell.words": ["cosnet", "esbenp", "oxlint", "turbopack", "vercel"]
 }
