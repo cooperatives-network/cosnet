@@ -1,5 +1,8 @@
 {
   "recommendations": [
+    // 语言可框架。
+    "vitest.explorer",
+
     // 配置相关。
     "redhat.vscode-yaml",
 
