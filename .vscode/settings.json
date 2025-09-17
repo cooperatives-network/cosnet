@@ -4,12 +4,12 @@
   "editor.tabSize": 2,
   "editor.rulers": [80],
 
-  // Format on save (require recommended extensions).
+  // 保存时格式化(需要安装推荐的扩展)。
   "editor.formatOnSave": true,
   "editor.codeActionsOnSave": { "source.organizeImports": "always" },
   "editor.defaultFormatter": "esbenp.prettier-vscode",
 
-  // File nesting patterns (enable as you wish).
+  // 文件嵌套模式(根据需要启用)。
   // "explorer.fileNesting.enabled": true,
   // "explorer.fileNesting.expand": false,
   "explorer.fileNesting.patterns": {
@@ -17,7 +17,7 @@
     "readme.md": "license, license-*"
   },
 
-  // Code spell checker (require recommended extensions).
+  // 代码拼写检查器(需要安装推荐的扩展)。
   "cSpell.ignorePaths": ["node_modules", "pnpm-lock.yaml", "LICENSE-*"],
   "cSpell.words": ["cosnet", "esbenp", "oxlint"]
 }

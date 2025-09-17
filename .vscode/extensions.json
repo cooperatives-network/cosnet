@@ -1,9 +1,9 @@
 {
   "recommendations": [
-    // Configurations.
+    // 配置相关。
     "redhat.vscode-yaml",
 
-    // Code qualities.
+    // 代码质量相关。
     "oxc.oxc-vscode",
     "esbenp.prettier-vscode",
     "streetsidesoftware.code-spell-checker"
